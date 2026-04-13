@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeScript エラーコード解説</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <div>
+          <h1 id="title"></h1>
+          <p id="subtitle"></p>
+        </div>
+        <div class="header-controls">
+          <button id="theme-toggle" class="icon-btn" type="button" title="Toggle theme" aria-label="Toggle theme">☀︎</button>
+          <div class="lang-switch">
+            <label id="lang-label" for="lang-select"></label>
+            <select id="lang-select"></select>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls">
+        <input id="search-input" type="search" spellcheck="false" autocomplete="off" />
+        <div class="category-wrap">
+          <span id="category-label"></span>
+          <div id="categories" class="categories"></div>
+          <span id="result-count" class="result-count"></span>
+        </div>
+      </section>
+
+      <section id="list" class="list" aria-live="polite"></section>
+    </main>
+
+    <footer>
+      <span id="footer"></span>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

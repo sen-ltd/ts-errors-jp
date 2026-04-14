@@ -54,3 +54,10 @@ MIT. See [LICENSE](./LICENSE).
 ---
 
 Part of the [SEN portfolio series](https://sen.ltd/portfolio/).
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/ts-errors-jp/
+- 📝 dev.to: https://dev.to/sendotltd/a-typescript-error-code-reference-explained-in-japanese-35-common-errors-4p9p
+<!-- /sen-publish:links -->
